@@ -4,10 +4,15 @@ Current (not finalized) project idea is a "poker simulator", programmed in Java.
 
 Greg:
 Shuffle
+  Done when the cards are in a random order and none are duplicated or missing. 
+
 Use a random number generator and data structure to "draw" a card, and remove it from the deck.
 
 Compare hands
+  Done when the higher value hand is correctly determined after the player has guessed "high or low".
+
 Store cards as objects to make shuffling consistent
+  The deck and the current discard pile should each be stored. Probably don't need to track the discard pile if a new deck of 52 is generated at the start of each new game or when cards run out.
 
 Kris
 Dealing hands
